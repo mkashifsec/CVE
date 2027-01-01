@@ -29,15 +29,6 @@
 
 Security researcher working across **application security, offensive security, vulnerability research, and security engineering**. Focused on identifying and validating security weaknesses, assessing real-world impact, and improving the security of applications and infrastructure. Long-term career goal: **Application Security Architect**.
 
-## Core Competencies
-
-| Application & Offensive Security | Infrastructure & Cloud Security |
-|---|---|
-| Web Application and API Security | Network Security Assessments |
-| Penetration Testing and Red Team Operations | Cloud Security Fundamentals |
-| Vulnerability Assessment and VAPT | Container and Infrastructure Security |
-| Authentication and Access Control Testing | CI/CD and Pipeline Security |
-| Vulnerability Research and Exploit Validation | Security Automation and Integration |
 
 ## Security Engineering
 
