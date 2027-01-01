@@ -2,7 +2,7 @@
 
 # Application Security & Offensive Security
 
-### AppSec · Red Teaming · Penetration Testing · VAPT · Cloud Security
+### AppSec · Red Teaming · Penetration Testing · VAPT · Network & Cloud Security
 
 **Security Researcher | Application Security | Offensive Security**
 
@@ -27,46 +27,41 @@
 
 ## Professional Summary
 
-Security researcher focused on **application and API security, offensive security testing, vulnerability research, and secure engineering**. Long-term career direction: **Application Security Architect**.
+Security researcher working across **application security, offensive security, vulnerability research, and security engineering**. Focused on identifying and validating security weaknesses, assessing real-world impact, and improving the security of applications and infrastructure. Long-term career goal: **Application Security Architect**.
 
 ## Core Competencies
 
-| Application & Offensive Security | Cloud & Security Engineering |
+| Application & Offensive Security | Infrastructure & Cloud Security |
 |---|---|
-| Web Application & API Security | Cloud Security |
-| Red Teaming & Penetration Testing | CI/CD Pipeline Security |
-| Vulnerability Assessment & VAPT | Docker & Container Security |
-| Network Security | SAST, DAST & SCA |
-| Vulnerability Research | Security Automation |
+| Web Application and API Security | Network Security Assessments |
+| Penetration Testing and Red Team Operations | Cloud Security Fundamentals |
+| Vulnerability Assessment and VAPT | Container and Infrastructure Security |
+| Authentication and Access Control Testing | CI/CD and Pipeline Security |
+| Vulnerability Research and Exploit Validation | Security Automation and Integration |
 
-## Technical Toolkit
+## Security Engineering
 
-**Application & API Security:** Burp Suite · OWASP ZAP · Postman · Swagger · ffuf
+- **Application Security:** Security testing across web applications and APIs, including authentication, authorization, input handling, and business logic.
+- **Secure Development:** Integrating security checks into development workflows and CI/CD pipelines.
+- **Code & Dependency Analysis:** Static analysis, open-source dependency review, and vulnerability identification.
+- **Container Security:** Image assessment, configuration review, and container risk reduction.
+- **Cloud Security:** Foundational cloud security practices, configuration awareness, and infrastructure risk assessment.
+- **AI Security:** Exploring security risks in AI-enabled systems and AI-assisted security research.
 
-**Network & Offensive Security:** Nmap · Wireshark · Metasploit · Linux · Ghidra
+## Technical Focus
 
-**Cloud & DevSecOps:** Docker · GitHub Actions · Semgrep · Trivy · Gitleaks
-
-**AI Security:** AIsec · AI-assisted security research
-
-## Security Engineering Practices
-
-- Application and API security testing, vulnerability validation and DAST.
-- CI/CD security checks and pipeline automation.
-- SAST, software composition analysis and dependency vulnerability scanning.
-- Docker image and container configuration security.
-- Secret detection and secure development workflows.
+Application and API testing · Network reconnaissance and traffic analysis · Vulnerability discovery and validation · Security assessment methodology · CI/CD security integration · Container and cloud security review · Technical reporting and responsible disclosure.
 
 ## Vulnerability Research & Disclosure
 
-Technical reports, research records and public disclosure references are organized in the year-based archives:
+Research reports and public disclosure records are maintained in year-based archives:
 
 - [2027 Research Index](2027-CVE-Research/README.md)
 - [2026 Research Archive](2026-CVE-Research/README.md)
 
 ## Responsible Security
 
-Testing and vulnerability reproduction are performed in controlled lab environments or on systems with explicit authorization. Findings emphasize reproducibility, impact validation and responsible disclosure.
+Security testing is conducted in controlled lab environments or against systems where explicit authorization has been granted. Research emphasizes reproducible findings, evidence-based impact assessment, clear remediation guidance, and responsible disclosure.
 
 ---
 
