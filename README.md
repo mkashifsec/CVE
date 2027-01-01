@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/AIsec-Security_Research-6D28D9?style=flat-square" alt="AIsec" />
 </p>
 
-[GitHub Profile](https://github.com/mkashifsec) · [2027 Research Index](2027-CVE-Research/README.md) · [2026 Research Archive](2026-CVE-Research/README.md)
+[GitHub](https://github.com/mkashifsec) · [LinkedIn](https://www.linkedin.com/in/mkashifsec/) · [Medium](https://medium.com/@mkashifsec) · [2027 Research Index](2027-CVE-Research/README.md) · [2026 Research Archive](2026-CVE-Research/README.md)
 
 </div>
 
