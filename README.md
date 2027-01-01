@@ -20,11 +20,11 @@
 </p>
 
 <p>
-  <a href="https://github.com/mkashifsec"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/mkashifsec/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@mkashifsec"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://github.com/mkashifsec/CVE/blob/main/2027-CVE-Research/README.md"><img src="https://img.shields.io/badge/2027-Research_Index-6D28D9?style=for-the-badge&logo=bookstack&logoColor=white" alt="2027 Research Index" /></a>
-  <a href="https://github.com/mkashifsec/CVE/blob/main/2026-CVE-Research/README.md"><img src="https://img.shields.io/badge/2026-Research_Archive-475569?style=for-the-badge&logo=readthedocs&logoColor=white" alt="2026 Research Archive" /></a>
+  <a href="https://github.com/mkashifsec"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/mkashifsec/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@mkashifsec"><img src="https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://github.com/mkashifsec/CVE/blob/main/2027-CVE-Research/README.md"><img src="https://img.shields.io/badge/2027-Research_Index-6D28D9?style=flat&logo=bookstack&logoColor=white" alt="2027 Research Index" /></a>
+  <a href="https://github.com/mkashifsec/CVE/blob/main/2026-CVE-Research/README.md"><img src="https://img.shields.io/badge/2026-Research_Archive-475569?style=flat&logo=readthedocs&logoColor=white" alt="2026 Research Archive" /></a>
 </p>
 
 </div>
