@@ -2,15 +2,14 @@
 
 # CVE Research Archive
 
-**Published vulnerability research · 2026**
+**Published vulnerability research**
 
 <img src="https://img.shields.io/badge/CVE%20records-9-2563eb?style=for-the-badge" alt="9 CVE records" />
 <img src="https://img.shields.io/badge/Projects-2-0f766e?style=for-the-badge" alt="2 projects" />
-<img src="https://img.shields.io/badge/Year-2026-7c3aed?style=for-the-badge" alt="2026" />
 
 A curated index of published security findings, technical reports, and public disclosure references.
 
-[Browse CVE-2026](CVE-2026/README.md) · [Repository](https://github.com/mkashifsec/CVE)
+[Browse CVE records](CVE-2026/README.md) · [Repository](https://github.com/mkashifsec/CVE)
 
 </div>
 
