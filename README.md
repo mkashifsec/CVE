@@ -2,17 +2,17 @@
 
 # Application Security & Offensive Security
 
-### Security Research | AppSec | Red Teaming | Penetration Testing | VAPT
+### AppSec | Red Teaming | Penetration Testing | VAPT | Cloud Security | DevSecOps
 
 <p>
   <img src="https://img.shields.io/badge/Published_CVE_Records-9-DC2626?style=for-the-badge" alt="9 published CVE records" />
   <img src="https://img.shields.io/badge/Projects-2-0F766E?style=for-the-badge" alt="2 projects" />
-  <img src="https://img.shields.io/badge/Research_Archive-2026_%7C_2027-2563EB?style=for-the-badge" alt="2026 and 2027 research archives" />
+  <img src="https://img.shields.io/badge/Focus-Application_%26_Cloud_Security-2563EB?style=for-the-badge" alt="Application and cloud security" />
 </p>
 
-A technical portfolio documenting vulnerability research, published CVE records, security advisories, and remediation verification.
+Application security, offensive security, vulnerability research, and security engineering.
 
-[2027 Research Index](2027-CVE-Research/README.md) · [2026 Published CVE Archive](2026-CVE-Research/README.md) · [GitHub Profile](https://github.com/mkashifsec)
+[2027 Research Index](2027-CVE-Research/README.md) · [2026 CVE Archive](2026-CVE-Research/README.md) · [GitHub Profile](https://github.com/mkashifsec)
 
 </div>
 
@@ -20,63 +20,53 @@ A technical portfolio documenting vulnerability research, published CVE records,
 
 ## Professional Focus
 
-My long-term career goal is **Application Security Architect**, with a broader focus on designing, assessing, and improving security across applications, infrastructure, and cloud environments.
+**Long-term goal: Application Security Architect**
 
-| Domain | Professional focus |
+| Application & Offensive Security | Cloud & Security Engineering |
 |---|---|
-| **Application Security** | Application security engineering, secure design, Web and API security, Secure SDLC |
-| **Offensive Security** | Red Teaming, penetration testing, vulnerability assessment and penetration testing (VAPT) |
-| **Infrastructure & Cloud Security** | Network security, cloud security, infrastructure security assessments |
-| **Security Engineering** | DevSecOps, security automation, vulnerability management |
+| Application and API Security | Cloud Security |
+| Red Teaming and Penetration Testing | DevSecOps and CI/CD Security |
+| VAPT and Vulnerability Assessment | Docker and Container Security |
+| Network Security | Security Automation |
+
+## DevSecOps & Security Tooling
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Semgrep-3D5AFE?style=flat-square" alt="Semgrep" />
+  <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square" alt="Trivy" />
+  <img src="https://img.shields.io/badge/Gitleaks-222222?style=flat-square" alt="Gitleaks" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+</p>
+
+- **CI/CD:** GitHub Actions, pipeline security
+- **Containers:** Docker, container image security
+- **SAST:** Semgrep
+- **Vulnerability & configuration scanning:** Trivy
+- **Secret scanning:** Gitleaks
+- **Web application testing / DAST workflows:** Burp Suite
 
 ## Published Vulnerability Research
 
-<div align="center">
+<kbd>9 published CVE records</kbd> · <kbd>2 affected projects</kbd>
 
-| CVE records | Projects |
-|:---:|:---:|
-| **9** | **2** |
+- **ProcessWire CMS:** 7 CVE records
+- **Tiny Tiny RSS:** 2 CVE records
 
-</div>
+Browse the archives for CVE identifiers, technical reports, and disclosure references:
 
-The published CVE archive currently documents findings affecting:
-
-- **ProcessWire CMS** — 7 CVE records
-- **Tiny Tiny RSS** — 2 CVE records
-
-Browse the year-based archives for CVE identifiers, technical reports, affected-version information, and public disclosure references.
-
-- **2026:** [Published CVE records and technical reports](2026-CVE-Research/README.md)
-- **2027:** [Research index](2027-CVE-Research/README.md)
-
-The 2027 directory is an index for future records. No 2027 CVE assignments are claimed.
-
-## Security Domains
-
-<p>
-  <img src="https://img.shields.io/badge/Application_Security-1D4ED8?style=flat-square" alt="Application Security" />
-  <img src="https://img.shields.io/badge/Security_Architecture-4338CA?style=flat-square" alt="Security Architecture" />
-  <img src="https://img.shields.io/badge/Red_Teaming-B91C1C?style=flat-square" alt="Red Teaming" />
-  <img src="https://img.shields.io/badge/Penetration_Testing-991B1B?style=flat-square" alt="Penetration Testing" />
-  <img src="https://img.shields.io/badge/VAPT-7C2D12?style=flat-square" alt="VAPT" />
-  <img src="https://img.shields.io/badge/Web_API_Security-0E7490?style=flat-square" alt="Web and API Security" />
-  <img src="https://img.shields.io/badge/Network_Security-0F766E?style=flat-square" alt="Network Security" />
-  <img src="https://img.shields.io/badge/Cloud_Security-0369A1?style=flat-square" alt="Cloud Security" />
-  <img src="https://img.shields.io/badge/DevSecOps-4D7C0F?style=flat-square" alt="DevSecOps" />
-</p>
+- [2026 Published CVE Archive](2026-CVE-Research/README.md)
+- [2027 Research Index](2027-CVE-Research/README.md) — reserved for future records; no 2027 CVE assignments are claimed.
 
 ## Disclosure & Testing
 
-Each CVE report links to supporting technical documentation and public disclosure references where available. Consult the relevant vendor advisory and CVE/CNA records for authoritative affected-version, severity, and scoring information.
-
-Testing and reproduction should be performed only in controlled laboratory environments or on systems for which explicit authorization has been granted.
+Reports document technical findings and public disclosure references where available. Testing is conducted only in controlled labs or on explicitly authorized systems.
 
 ---
 
 <div align="center">
 
-**Maintained by [mkashifsec](https://github.com/mkashifsec)**
-
-[Source repository](https://github.com/mkashifsec/CVE)
+**[GitHub Profile](https://github.com/mkashifsec)** · **[CVE Research Repository](https://github.com/mkashifsec/CVE)**
 
 </div>
