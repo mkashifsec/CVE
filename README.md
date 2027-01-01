@@ -1,10 +1,10 @@
 <div align="center">
 
-# Application Security & Offensive Security
+# Application Security & Penetration Testing
 
-### AppSec · Red Teaming · Penetration Testing · VAPT · Network Security · Cloud Security
+### Web & API Security · Vulnerability Research · VAPT · Network Security · Cloud Security
 
-**Security Researcher | Vulnerability Research | Security Engineering**
+**Security Researcher | Application Security | Penetration Testing**
 
 <p>
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
@@ -33,14 +33,14 @@
 
 ## Professional Summary
 
-Security researcher focused on **application security and offensive security**, with experience in vulnerability research and security assessment. Interested in strengthening applications, APIs, and infrastructure through practical testing, impact validation, and security-focused engineering. Long-term career goal: **Application Security Architect**.
+Security researcher focused on **application security, web and API testing, vulnerability research, and penetration testing**. Experienced in assessing security weaknesses, validating impact, and documenting findings. Also developing practical capabilities in **cloud security and DevSecOps**. Long-term career goal: **Application Security Architect**.
 
 ## Security Capabilities
 
-- **Application Security:** Web and API security assessments, authentication and authorization testing, business logic analysis, and secure design practices.
-- **Offensive Security:** Penetration testing, VAPT, network reconnaissance, attack-surface assessment, and exploitation validation.
-- **Security Engineering:** CI/CD security, SAST, DAST, software composition analysis, and security automation.
-- **Cloud & Container Security:** Cloud configuration review, Docker image assessment, and container security.
+- **Application Security:** Web and API security assessments, authentication and authorization testing, and business logic analysis.
+- **Penetration Testing & VAPT:** Security assessments, network reconnaissance, attack-surface analysis, and vulnerability validation.
+- **Cloud & Container Security:** Cloud security fundamentals, configuration review, and container security.
+- **DevSecOps:** CI/CD security, static and dynamic testing, dependency analysis, and security automation.
 - **AI Security:** Exploring security risks in AI-enabled applications and AI-assisted security research.
 
 ## Vulnerability Research & Disclosure
